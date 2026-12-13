@@ -2,7 +2,7 @@
 
 Qt6 / C++17 desktop application that visualizes CAN bus traffic — a lightweight CANoe-style trace window. It reads a framed binary protocol over a serial port and displays a live, ID-keyed table of received CAN messages.
 
-CanTracer is the host half of a two-repository project. The hardware half is **[STM32F446_Comm](../STM32F446_Comm)** (`D:\01_Git\STM32F446_Comm`) — bare-metal STM32F446RETx firmware acting as a CAN-to-UART bridge. The two repos share a wire format but no source code, so **any change to the frame layout must be mirrored in both**; nothing catches a mismatch at build time.
+CanTracer is the host half of a two-repository project. The hardware half is **[STM32F446_Comm](../STM32F446_Comm)** — bare-metal STM32F446RETx firmware acting as a CAN-to-UART bridge. The two repos share a wire format but no source code, so **any change to the frame layout must be mirrored in both**; nothing catches a mismatch at build time.
 
 ## Architecture
 
